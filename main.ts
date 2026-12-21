@@ -1,5 +1,10 @@
-// I Framed the Thumb — one line, at most 200 characters. R4 revised after independent R3 review.
+// I Framed the Thumb — one line, at most 200 characters.
 // Champion of a 16-candidate tournament (see REQ.md / CANDIDATES.md).
+// R3 independent review passed it and R4 fixed a logic seam: the photo
+// is on his own phone now, so the thumb being his makes sense.
+// The joke is stubbornness, not confusion: corrected, he framed it
+// anyway, then lands warm on Sunday and cake like a real grandpa text.
+// Short sentences, small confusion, big warmth: the brief in one text.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const line =
